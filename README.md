@@ -6,9 +6,9 @@ Plain static HTML. No database, no server code.
 
 - `content/entries/*.md` — one file per entry (title, date, sections, tags + text).
   `sections` puts it in Music / Installations / Publications / Software;
-  every entry also appears in Recent.
+  every entry also appears in Timeline.
 - `content/home.md` — the front page (Next, About, music selection).
-  `{{latest}}` marks where the latest entries list goes.
+  `:::next` and `:::about` mark the two boxes at the top.
 - `media/` — web-sized images used by the entries.
 - `style.css` — the whole design.
 - `tools/build.py` — regenerates all the HTML: `python3 tools/build.py`

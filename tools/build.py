@@ -6,7 +6,7 @@
                                       # site can be browsed from disk
 
 No dependencies. Generated: index.html, 404.html, redirects.json and the
-folders recent/ music/ installations/ publications/ software/ and one folder per year.
+folders timeline/ music/ installations/ publications/ software/ and one folder per year.
 """
 import html, json, os, re, shutil, sys
 from datetime import date
@@ -17,10 +17,12 @@ LOCAL = "--local" in sys.argv
 
 SITE = "enrike hurtado"
 TAGLINE = "making rules to make music"
-NAV = [("recent", "Recent"), ("music", "Music"), ("installations", "Installations"),
+NAV = [("timeline", "Timeline"), ("music", "Music"), ("installations", "Installations"),
        ("publications", "Publications"), ("software", "Software")]
 KIND = {"concert": "concert", "conference": "talk", "music": "music",
-        "installations": "installation", "publications": "publication", "software": "software"}
+        "installations": "installation", "publications": "publication", "software": "software",
+        "news": "news"}
+FILTERS = ["concert", "talk", "music", "installation", "publication", "software", "news"]
 MONTHS = "January February March April May June July August September October November December".split()
 
 
@@ -172,8 +174,7 @@ def page(title, body, depth, current=None, description=""):
 </head>
 <body>
 <header class="site">
-  <a class="name" href="/">{SITE}</a>
-  <span class="tagline">{TAGLINE}</span>
+  <div class="brand"><a class="name" href="/">{SITE}</a><span class="tagline">{TAGLINE}</span></div>
   <nav>{nav}</nav>
 </header>
 <main>
@@ -190,26 +191,53 @@ def page(title, body, depth, current=None, description=""):
     return re.sub(r'(href|src)="(/[^"]*)"', lambda m: f'{m[1]}="{rel(m[2], depth)}"', doc)
 
 
-def entry_list(entries, show_kind=True, by_year=True):
+def chip(k):
+    return f'<span class="kind k-{k}">{k}</span>' if k else ""
+
+
+def entry_list(entries, show_kind=True):
     out, year = [], None
     for e in entries:
         y = e["date"][:4]
-        if by_year and y != year:
+        if y != year:
             if year:
-                out.append("</ol>")
-            out.append(f'<h2 class="year" id="y{y}">{y}</h2><ol class="list">')
+                out.append("</ol></section>")
+            out.append(f'<section class="year"><h2 id="y{y}">{y}</h2><ol class="list">')
             year = y
-        elif not out:
-            out.append('<ol class="list">')
         d = "" if e["approx"] else f'{int(e["date"][8:10])} {MONTHS[int(e["date"][5:7]) - 1][:3]}'
-        if not by_year:
-            d = (d + " " if d else "") + y
         k = kind(e)
-        out.append(f'<li><time datetime="{e["date"]}">{d}</time>'
-                   f'<a href="{e["url"]}">{esc(e["title"])}</a>'
-                   + (f'<span class="kind">{k}</span>' if show_kind and k else "") + "</li>")
-    out.append("</ol>")
+        out.append(f'<li data-kind="{k}"><time datetime="{e["date"]}">{d}</time>'
+                   f'<a href="{e["url"]}">{esc(e["title"])}</a>' + (chip(k) if show_kind else "") + "</li>")
+    out.append("</ol></section>")
     return "\n".join(out)
+
+
+FILTER_JS = """<script>
+// Timeline filter: show only one kind of entry.
+{
+  const bar = document.querySelector('.filters');
+  bar.addEventListener('click', ev => {
+    const b = ev.target.closest('button');
+    if (!b) return;
+    const k = b.dataset.k;
+    bar.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    document.querySelectorAll('.list li').forEach(li => li.hidden = k && li.dataset.kind !== k);
+    document.querySelectorAll('section.year').forEach(s =>
+      s.hidden = !s.querySelector('li:not([hidden])'));
+  });
+}
+</script>"""
+
+
+def blocks(text):
+    """:::name ... ::: -> <div class="name"> ... </div>"""
+    parts, pos = [], 0
+    for m in re.finditer(r"(?ms)^:::(\w+)\n(.*?)^:::\s*$", text):
+        parts.append(markdown(text[pos:m.start()]))
+        parts.append(f'<div class="{m[1]}">\n{markdown(m[2])}\n</div>')
+        pos = m.end()
+    parts.append(markdown(text[pos:]))
+    return "\n".join(p for p in parts if p.strip())
 
 
 def write(path, text):
@@ -231,23 +259,21 @@ def build():
 
     # entry pages
     for e in entries:
-        secs = " · ".join(f'<a href="/{s}/">{s}</a>' for s in e["sections"])
-        k = kind(e)
-        meta = f'<time datetime="{e["date"]}">{nice_date(e)}</time>'
-        if secs:
-            meta += f" · {secs}"
-        elif k:
-            meta += f" · {k}"
+        home_sec = e["sections"][0] if e["sections"] else "timeline"
+        meta = f'<time datetime="{e["date"]}">{nice_date(e)}</time> {chip(kind(e))}'
         body = (f'<article class="entry">\n<p class="meta">{meta}</p>\n<h1>{esc(e["title"])}</h1>\n'
-                f'{markdown(e["body"])}\n</article>\n'
-                f'<p class="back"><a href="/{e["sections"][0] if e["sections"] else "recent"}/">← '
-                f'{e["sections"][0] if e["sections"] else "recent"}</a></p>')
-        write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 2,
-                                                e["sections"][0] if e["sections"] else "recent"))
+                f'<div class="text">\n{markdown(e["body"])}\n</div>\n</article>\n'
+                f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>')
+        write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 2, home_sec))
 
     # list pages
-    write("recent/index.html", page(f"Recent — {SITE}",
-                                     "<h1 class=\"page\">Recent</h1>\n" + entry_list(entries), 1, "recent"))
+    present = {kind(e) for e in entries}
+    buttons = '<button data-k="" aria-pressed="true">all</button>' + "".join(
+        f'<button data-k="{k}" class="k-{k}" aria-pressed="false">{k}</button>' for k in FILTERS if k in present)
+    write("timeline/index.html", page(
+        f"Timeline — {SITE}",
+        f'<h1 class="page">Timeline</h1>\n<div class="filters" role="group" aria-label="Filter">{buttons}</div>\n'
+        + entry_list(entries) + "\n" + FILTER_JS, 1, "timeline"))
     for key, label in NAV[1:]:
         sel = [e for e in entries if key in e["sections"]]
         write(f"{key}/index.html", page(f"{label} — {SITE}",
@@ -256,10 +282,6 @@ def build():
 
     # home
     home = open(os.path.join(CONTENT, "home.md"), encoding="utf-8").read()
-    latest = ('<section class="latest"><h2>Latest</h2>\n' + entry_list(entries[:6], by_year=False) +
-              '\n<p class="more"><a href="/recent/">all entries →</a></p></section>')
-    parts = home.split("{{latest}}")
-    body = markdown(parts[0]) + (latest + markdown(parts[1]) if len(parts) > 1 else "")
     script = """<script>
 // Old TiddlyWiki links (#Some%20title) -> new page
 if (location.hash.length > 1) fetch('redirects.json').then(r => r.json()).then(m => {
@@ -268,10 +290,10 @@ if (location.hash.length > 1) fetch('redirects.json').then(r => r.json()).then(m
   if (u) location.replace(u.slice(1));
 }).catch(() => {});
 </script>"""
-    write("index.html", page(f"{SITE} — {TAGLINE}", f'<div class="home">{body}</div>\n{script}', 0))
+    write("index.html", page(f"{SITE} — {TAGLINE}", f'<div class="home">\n{blocks(home)}\n</div>\n{script}', 0))
     write("404.html", page(f"Not found — {SITE}",
                            '<h1 class="page">Not found</h1><p>This page does not exist. '
-                           'Try <a href="/recent/">the list of all entries</a>.</p>', None))
+                           'Try <a href="/timeline/">the list of all entries</a>.</p>', None))
     write("redirects.json", json.dumps({e["title"]: e["url"] for e in entries}, ensure_ascii=False, indent=0))
     print(f"built {len(entries)} entries" + (" (local mode)" if LOCAL else ""))
 
