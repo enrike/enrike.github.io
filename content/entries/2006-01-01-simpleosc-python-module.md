@@ -3,6 +3,7 @@ title: SimpleOSC Python module
 date: 2006-01-01
 sections: software
 date-approx: yes
+summary: Very simple OSC library for Python.
 ---
 
 This module just provides the simpified API to pyOSC library by V2 which can be found here. 

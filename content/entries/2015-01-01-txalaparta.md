@@ -3,6 +3,7 @@ title: Digital txalaparta
 date: 2015-01-01
 sections: software
 date-approx: yes
+summary: Generative and interactive txalaparta, from my PhD research.
 ---
 
 Software to research txalaparta rhythms by implementing them in a digital system. It was developed as part of my doctoral research on algorithmic music and the txalaparta.

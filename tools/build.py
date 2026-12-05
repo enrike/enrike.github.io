@@ -131,6 +131,7 @@ def read_entry(path):
         "title": meta["title"], "date": meta["date"], "approx": "date-approx" in meta,
         "sections": meta.get("sections", "").split(), "tags": meta.get("tags", "").split(),
         "url": f"/archive/{year}/{slug}/", "body": body,
+        "summary": meta.get("summary", ""),
         "image": (re.search(r"!\[[^\]]*\]\((/media/[^)\s]+)\)", body) or [None, None])[1],
     }
 
@@ -208,7 +209,10 @@ def entry_list(entries, show_kind=True, thumbs=False):
         d = "" if e["approx"] else f'{int(e["date"][8:10])} {MONTHS[int(e["date"][5:7]) - 1][:3]}'
         k = kind(e)
         out.append(f'<li data-kind="{k}"><time datetime="{e["date"]}">{d}</time>'
-                   f'<a href="{e["url"]}">{esc(e["title"])}</a>' + (chip(k) if show_kind else "")
+                   + (f'<div class="name"><a href="{e["url"]}">{esc(e["title"])}</a>'
+                      f'<span class="summary">{esc(e["summary"])}</span></div>'
+                      if thumbs and e["summary"] else f'<a href="{e["url"]}">{esc(e["title"])}</a>')
+                   + (chip(k) if show_kind else "")
                    + ((f'<a class="thumb" href="{e["url"]}" tabindex="-1" aria-hidden="true">'
                        f'<img src="{e["image"]}" alt="" loading="lazy"></a>' if e["image"] else "<span></span>")
                       if thumbs else "") + "</li>")

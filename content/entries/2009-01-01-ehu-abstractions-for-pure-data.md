@@ -3,6 +3,7 @@ title: ehu abstractions for Pure Data
 date: 2009-01-01
 date-approx: yes
 sections: software
+summary: Pure Data abstractions for sound, video, cameras and Arduino.
 ---
 
 A set of abstractions for Pure Data, made for rapid prototyping of interactive systems. They cover video, cameras, pictures, sample playback, audio effects, Arduino, DMX and general utilities.

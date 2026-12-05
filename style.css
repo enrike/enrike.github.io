@@ -109,6 +109,8 @@ ol.list a:hover { color: var(--ink); text-decoration: underline; }
 ol.list li[hidden], section.year[hidden] { display: none; }
 ol.list.thumbs li { grid-template-columns: 4.2rem minmax(0, 1fr) 112px; align-items: center; }
 ol.list .thumb { display: block; line-height: 0; }
+ol.list .name { display: flex; flex-direction: column; gap: 2px; }
+ol.list .summary { font-size: 13px; color: var(--muted); line-height: 1.4; }
 ol.list .thumb img { width: 112px; height: 70px; object-fit: cover; object-position: left top; border-radius: 4px; border: 1px solid var(--rule); background: var(--soft); }
 
 /* home: about + next side by side, music selection below */

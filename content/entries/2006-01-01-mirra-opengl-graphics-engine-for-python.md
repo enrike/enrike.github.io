@@ -3,6 +3,7 @@ title: Mirra OpenGL Graphics Engine for Python
 date: 2006-01-01
 sections: software
 date-approx: yes
+summary: 2D OpenGL graphics library for Python.
 ---
 
 A Python OpenGL 2D graphics library.
