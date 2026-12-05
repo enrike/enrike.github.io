@@ -5,8 +5,6 @@ sections: software
 date-approx: yes
 ---
 
-VideoBat . VJ application
-
 Lauki .
 ![Lauki](/media/ixi-lauki.webp)
 video demo - http://www.youtube.com/watch?v=cVS4-Dh3S-E
