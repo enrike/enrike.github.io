@@ -2,6 +2,7 @@
 title: Afuera: La desaparición del underground como síntoma
 date: 2021-07-08
 sections: publications
+summary: Journal article · AusArt, vol. 9 nº 1
 ---
 
 Afuera: La desaparición del underground como síntoma

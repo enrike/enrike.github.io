@@ -2,6 +2,7 @@
 title: Uhin #5 fanzine.
 date: 2024-04-02
 sections: publications
+summary: Fanzine · Uhin #5
 ---
 
 Uhin #5 fanzine. 

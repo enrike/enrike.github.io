@@ -2,6 +2,7 @@
 title: Artículo "Workshops: simbiosis entre la formación académica universitaria y su contexto socio- cultural y laboral"
 date: 2014-10-10
 sections: publications
+summary: Conference paper · congress proceedings (with Águeda Simó and Sílvia Pinto Ferreira)
 ---
 
 Artículo "Workshops: simbiosis entre la formación académica universitaria y su contexto socio- cultural y laboral"

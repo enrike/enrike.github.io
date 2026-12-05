@@ -2,6 +2,7 @@
 title: NIME reader article 2017
 date: 2017-05-01
 sections: publications
+summary: Book chapter · A NIME Reader (Springer)
 ---
 
 A NIME Reader. Fifteen Years of New Interfaces for Musical Expression

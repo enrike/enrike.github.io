@@ -212,7 +212,7 @@ def entry_list(entries, show_kind=True, thumbs=False):
         out.append(f'<li data-kind="{k}"><time datetime="{e["date"]}">{d}</time>'
                    + (f'<div class="name"><a href="{e["url"]}">{esc(e["title"])}</a>'
                       f'<div class="summary">{esc(e["summary"])}</div></div>'
-                      if thumbs and e["summary"] else f'<a href="{e["url"]}">{esc(e["title"])}</a>')
+                      if not show_kind and e["summary"] else f'<a href="{e["url"]}">{esc(e["title"])}</a>')
                    + (chip(k) if show_kind else "")
                    + ((f'<a class="thumb" href="{e["url"]}" tabindex="-1" aria-hidden="true">'
                        f'<img src="{e["image"]}" alt="" loading="lazy"></a>' if e["image"] else "<span></span>")

@@ -2,6 +2,7 @@
 title: Real-Time Musical Collaboration With a Probabilistic Model
 date: 2025-02-06
 sections: publications
+summary: Conference paper · CBMI 2024 (IEEE)
 ---
 
 https://ieeexplore.ieee.org/document/10858876

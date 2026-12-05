@@ -3,6 +3,7 @@ title: The Phenomenology of Musical Instruments: A Survey
 date: 2008-10-01
 tags: news
 sections: publications
+summary: Journal article · eContact! 10.4 (with Thor Magnusson)
 ---
 
 by Thor Magnusson and Enrike Hurtado Mendieta

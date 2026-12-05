@@ -2,6 +2,7 @@
 title: Interaction 2021 Málaga
 date: 2021-09-15
 sections: publications
+summary: Conference papers · Interacción 2021, Málaga
 ---
 
 XI International Human-Computer Interaction conference

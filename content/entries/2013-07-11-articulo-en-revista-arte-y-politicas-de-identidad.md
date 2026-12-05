@@ -2,6 +2,7 @@
 title: Artículo en revista Arte y políticas de identidad.
 date: 2013-07-11
 sections: publications
+summary: Journal article · Arte y políticas de identidad, vol. 9
 ---
 
 Arte y máquinas

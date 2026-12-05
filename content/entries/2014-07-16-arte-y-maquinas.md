@@ -2,6 +2,7 @@
 title: Arte y máquinas
 date: 2014-07-16
 sections: publications
+summary: Journal article · Arte y políticas de identidad, vol. 9
 ---
 
 Arte y máquinas. Enrique Hurtado Mendieta
