@@ -234,7 +234,12 @@ def blocks(text):
     parts, pos = [], 0
     for m in re.finditer(r"(?ms)^:::(\w+)\n(.*?)^:::\s*$", text):
         parts.append(markdown(text[pos:m.start()]))
-        parts.append(f'<div class="{m[1]}">\n{markdown(m[2])}\n</div>')
+        inner = markdown(m[2])
+        if "<h4" in inner:  # group each "#### title" with what follows it
+            head, *items = re.split(r"(?=<h4)", inner)
+            inner = head + '<div class="items">' + "".join(
+                f'<div class="item">{it}</div>' for it in items) + "</div>"
+        parts.append(f'<div class="{m[1]}">\n{inner}\n</div>')
         pos = m.end()
     parts.append(markdown(text[pos:]))
     return "\n".join(p for p in parts if p.strip())
