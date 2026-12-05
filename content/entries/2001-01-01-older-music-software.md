@@ -1,6 +1,6 @@
 ---
 title: older music software
-date: 2011-12-03
+date: 2001-01-01
 sections: software
 date-approx: yes
 ---
