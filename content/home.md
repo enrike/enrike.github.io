@@ -29,12 +29,6 @@ In 2015 he completed a PhD at the University of the Basque Country which explore
 
 <iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=1175006484/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/" seamless><a href="https://repetidor-shop.bandcamp.com/album/zakhur-hil-bati">Zakhur hil bati by IbonRG eta Enrike Hurtado</a></iframe>
 
-#### Lets Take it Over track at *SIMBIOSIS II* 11/24
-
-a compilation to collect aid for those affected by the DANA in southeastern Spain
-
-<iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=3135200667/size=small/bgcol=ffffff/linkcol=0687f5/track=1767064752/transparent=true/" seamless><a href="https://donationsrecords.bandcamp.com/album/simbiosis-ii">SIMBIOSIS  II by Various Artists</a></iframe>
-
 #### Gorputzaren Atzean. Online mini serie. 03/24
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/2D5JWls_XpA?si=-ix3z0MCqGFIJfaN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
