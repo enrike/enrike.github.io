@@ -1,6 +1,6 @@
 ---
 title: Mirra OpenGL Graphics Engine for Python
-date: 2011-12-03
+date: 2006-01-01
 sections: software
 date-approx: yes
 ---
