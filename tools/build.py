@@ -23,6 +23,7 @@ KIND = {"concert": "concert", "conference": "talk", "music": "music",
         "installations": "installation", "publications": "publication", "software": "software",
         "news": "news"}
 FILTERS = ["concert", "talk", "music", "installation", "publication", "software", "news"]
+CSS_VERSION = __import__("hashlib").md5(open(os.path.join(ROOT, "style.css"), "rb").read()).hexdigest()[:8]
 MONTHS = "January February March April May June July August September October November December".split()
 
 
@@ -172,7 +173,7 @@ def page(title, body, depth, current=None, description=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(description or TAGLINE)}">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v={CSS_VERSION}">
 </head>
 <body>
 <header class="site">
@@ -210,7 +211,7 @@ def entry_list(entries, show_kind=True, thumbs=False):
         k = kind(e)
         out.append(f'<li data-kind="{k}"><time datetime="{e["date"]}">{d}</time>'
                    + (f'<div class="name"><a href="{e["url"]}">{esc(e["title"])}</a>'
-                      f'<span class="summary">{esc(e["summary"])}</span></div>'
+                      f'<div class="summary">{esc(e["summary"])}</div></div>'
                       if thumbs and e["summary"] else f'<a href="{e["url"]}">{esc(e["title"])}</a>')
                    + (chip(k) if show_kind else "")
                    + ((f'<a class="thumb" href="{e["url"]}" tabindex="-1" aria-hidden="true">'
