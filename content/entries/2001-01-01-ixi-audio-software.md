@@ -1,5 +1,5 @@
 ---
-title: older music software
+title: ixi audio
 date: 2001-01-01
 sections: software
 date-approx: yes
