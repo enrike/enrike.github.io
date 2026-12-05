@@ -1,0 +1,14 @@
+---
+title: SimpleOSC Python module
+date: 2011-12-03
+sections: software
+date-approx: yes
+---
+
+This module just provides the simpified API to pyOSC library by V2 which can be found here. 
+https://trac.v2.nl/wiki/pyOSC
+SimpleOSC is designed to be used by students or newies who dont know much about OSC or programing but need to set a very basic OSC communication up. We also developed some examples of pyOSC here
+http://ixi-audio.net/content/download/pyOSC_examples.zip
+
+Download crossplatform source, documentation and examples
+http://ixi-audio.net/content/download/SimpleOSC-0.3.zip

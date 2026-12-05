@@ -1,0 +1,98 @@
+/* enrike hurtado — one column, black on white, one accent colour.
+   System fonts only: nothing loads from other servers. */
+
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --ink: #141414;
+  --muted: #7a7a7a;
+  --rule: #e6e6e6;
+  --accent: #c4201b;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #121212; --ink: #e9e7e3; --muted: #8d8b87; --rule: #2a2a2a; --accent: #ff5a4e; }
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding: 0 20px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 18px/1.6 var(--serif);
+  overflow-wrap: break-word;
+}
+
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; text-decoration-color: var(--muted); }
+a:hover { color: var(--accent); text-decoration-color: currentColor; }
+a.url { word-break: break-all; }
+
+/* header */
+header.site { padding: 56px 0 28px; border-bottom: 1px solid var(--rule); margin-bottom: 40px; }
+header.site .name { font-size: 30px; line-height: 1.1; text-decoration: none; letter-spacing: -0.01em; }
+header.site .tagline { display: block; margin-top: 4px; color: var(--muted); font-style: italic; }
+header.site nav { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 6px 22px; font: 15px/1.4 var(--sans); }
+header.site nav a { text-decoration: none; color: var(--muted); }
+header.site nav a:hover { color: var(--ink); }
+header.site nav a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
+
+/* headings */
+h1, h2, h3, h4 { font-weight: normal; line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 34px; margin: 0 0 24px; letter-spacing: -0.01em; }
+h2 { font-size: 24px; margin: 48px 0 12px; }
+h3 { font-size: 20px; margin: 36px 0 8px; }
+h4 { font-size: 18px; margin: 28px 0 6px; font-style: italic; }
+h1.page { margin-bottom: 8px; }
+
+/* lists of entries */
+h2.year { font: 600 13px/1 var(--sans); color: var(--muted); margin: 40px 0 6px; letter-spacing: 0.02em; }
+ol.list { list-style: none; margin: 0; padding: 0; }
+ol.list li {
+  display: grid;
+  grid-template-columns: 5.2em minmax(0, 1fr) auto;
+  gap: 0 14px;
+  align-items: baseline;
+  padding: 9px 0;
+  border-top: 1px solid var(--rule);
+}
+ol.list time, ol.list .kind { font: 13px/1.4 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+ol.list a { text-decoration: none; line-height: 1.35; }
+ol.list a:hover { text-decoration: underline; }
+.latest ol.list li { grid-template-columns: 7.6em minmax(0, 1fr) auto; }
+.latest h2 { margin-bottom: 14px; }
+p.more { font: 14px/1.4 var(--sans); margin-top: 14px; }
+
+/* entry pages */
+.entry .meta { font: 14px/1.4 var(--sans); color: var(--muted); margin: 0 0 10px; }
+.entry .meta a { color: var(--muted); }
+.entry img { display: block; max-width: 100%; height: auto; margin: 24px 0; }
+p.back { font: 14px/1.4 var(--sans); margin: 56px 0 0; }
+p.back a { text-decoration: none; color: var(--muted); }
+
+/* embeds: bandcamp, youtube, vimeo... */
+iframe { display: block; max-width: 100%; border: 0; margin: 20px 0; }
+iframe[src*="youtube"], iframe[src*="vimeo"] { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+iframe[src*="bandcamp"] { width: 100% !important; max-width: 420px; background: #fff; }
+iframe[src*="bandcamp"][src*="size=small"] { max-width: 100%; }
+
+blockquote { margin: 24px 0; padding-left: 20px; border-left: 2px solid var(--rule); color: var(--muted); font-size: 17px; }
+pre { font-size: 13px; line-height: 1.5; overflow-x: auto; padding: 14px 0; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 36px 0; }
+ul { padding-left: 1.2em; }
+
+.home > h2:first-child { margin-top: 0; }
+
+footer.site { margin: 80px 0 40px; padding-top: 20px; border-top: 1px solid var(--rule); font: 13px/1.4 var(--sans); color: var(--muted); }
+footer.site a { color: var(--muted); text-decoration: none; }
+
+@media (max-width: 600px) {
+  body { font-size: 17px; }
+  header.site { padding-top: 32px; }
+  h1 { font-size: 28px; }
+  ol.list li, .latest ol.list li { grid-template-columns: minmax(0, 1fr) auto; }
+  ol.list time { grid-column: 1 / -1; }
+}
