@@ -1,11 +1,5 @@
 :::next
 ## Next
-
-2026/09/11-12-13 Ibon RG + Enrike Hurtado.
-
-- [Zaragoza. Via Lactea](/archive/2026/ibon-rg-enrike-hurtado-via-lactea-zaragoza/)
-- [Benidorm. Club Náutico (musicando imágenes de Jaio Lertxundi)](/archive/2026/ibon-rg-enrike-hurtado-club-nautico-benidorm/)
-- [València. Euskal Etxea](/archive/2026/ibon-rg-enrike-hurtado-euskal-etxea-valencia/)
 :::
 
 :::about
