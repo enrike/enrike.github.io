@@ -2,6 +2,7 @@
 title: old article at Zehar magazine
 date: 2005-01-01
 tags: news
+sections: publications
 date-approx: yes
 ---
 
