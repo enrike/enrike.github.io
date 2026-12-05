@@ -115,7 +115,8 @@ ol.list li[hidden], section.year[hidden] { display: none; }
 .home > .next { grid-column: 2; grid-row: 1; align-self: start; padding-left: 18px; border-left: 2px solid var(--accent); font-size: 14px; }
 .home h2 { margin-top: 0; }
 .home .selection h2 { margin-bottom: 20px; }
-.home .next p { margin: 0 0 6px; font-weight: 600; }
+.home .next p { margin: 0 0 8px; }
+.home .next p:first-of-type { font-weight: 600; }
 .home .next ul { margin: 0; padding-left: 1.1em; }
 .home .about p { max-width: 68ch; }
 .home > .selection { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--rule); }

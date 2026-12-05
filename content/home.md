@@ -1,5 +1,9 @@
 :::next
 ## Next
+
+2026/12/19 18:00h. Santurtzi, La Kelo Gaztetxea
+
+[Catarsis Deseada + Uhin Fanzine #8](/archive/2026/catarsis-deseada-uhin-fanzine-8-la-kelo-santurtzi/). Presentación de libro y fanzine con conciertos de Ibon RG, Garazi Navas, Enrike Hurtado y Aizpea de Atxa.
 :::
 
 :::about
