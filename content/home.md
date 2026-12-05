@@ -20,6 +20,7 @@ In 2015 he completed a PhD at the University of the Basque Country which explore
 
 <!--Hurtado has released music under his own name and the pseudonyms Bazterrak and Azunak on labels such us Crystal Mine, Eclectic Reactions, Pan y Rosas Discos, Antena.br, Larraskito and ixi audio. Enrike has collaborated, among others, with Miguel A. Garcia, Thor Magnusson, Mattin and the experimental film maker Jorge Nuñez. In 2021 he started collaborating with Ibon RG in a project that mixes free improvisation, drone and noise music with traditional music from the Basque Country. The duo released the acclaimed oMOrruMU baMAt LP this year on Repetidor (Madrid). Hurtado has performed in different festivals and venues such as Zarata Fest, MEM and Le Larraskitu club in Bilbao, Ultrasound in Huddersfield, Ertz in Bera, Pixelache in Helsinki, Künstlerhaus Büchsenhausen in Innsbruck, La Faena in Madrid and Academia de España in Roma. -->
 
+:::selection
 ## A music selection (in chronological order) :
 
 #### 24.25. Enrike Hurtado 07/2026 published by Repetidor
@@ -52,3 +53,4 @@ a compilation to collect aid for those affected by the DANA in southeastern Spai
 
 #### Ibon RG & Enrike Hurtado "Omorrumu Bamat". vinyl. 2021
 <iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=3407084317/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/" seamless><a href="https://repetidor-shop.bandcamp.com/album/omorrumu-bamat">oMOrruMU baMAt by IbonRG, Enrike Hurtado</a></iframe>
+:::
