@@ -1,6 +1,6 @@
 ---
 title: ehu. Tools for SuperCollider
-date: 2026-02-06
+date: 2019-01-01
 sections: software
 date-approx: yes
 ---
