@@ -16,3 +16,5 @@ Thor Magnusson and Enrike Hurtado
 ISSN 2196-6966
 
 https://link.springer.com/content/pdf/10.1007/978-3-319-47214-0_21
+
+An expanded version was published in eContact! in 2008: [The Phenomenology of Musical Instruments: A Survey](/archive/2008/the-phenomenology-of-musical-instruments-a-survey/)

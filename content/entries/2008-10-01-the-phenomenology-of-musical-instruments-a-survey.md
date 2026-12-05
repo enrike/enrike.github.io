@@ -15,4 +15,4 @@ A revised and expanded version of the paper "The Acoustic, the Digital and the B
 
 https://nime.org/proc/nime2007_magnusson/
 
-Reprinted in 2017 in A NIME Reader (Springer): ["The Acoustic, the Digital and the Body" in A NIME Reader](/archive/2017/the-acoustic-the-digital-and-the-body-a-nime-reader/)
+Reprinted in 2017 in A NIME Reader (Springer): [NIME reader article 2017](/archive/2017/nime-reader-article-2017/)
