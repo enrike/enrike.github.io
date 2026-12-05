@@ -11,7 +11,7 @@ Plain static HTML. No database, no server code.
   `:::next` and `:::about` mark the two boxes at the top.
 - `media/` — web-sized images used by the entries.
 - `style.css` — the whole design.
-- `tools/build.py` — regenerates all the HTML: `python3 tools/build.py`
+- `tools/build.py` — regenerates all the HTML (entry pages go in `archive/`): `python3 tools/build.py`
 - `tools/migrate.py` — one-off conversion from the old TiddlyWiki (kept for reference).
 
 `phd.html` and `stuff.html` are separate TiddlyWikis and are not touched.

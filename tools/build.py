@@ -6,7 +6,7 @@
                                       # site can be browsed from disk
 
 No dependencies. Generated: index.html, 404.html, redirects.json and the
-folders timeline/ music/ installations/ publications/ software/ and one folder per year.
+folders timeline/ music/ installations/ publications/ software/ and archive/ (one page per entry, by year).
 """
 import html, json, os, re, shutil, sys
 from datetime import date
@@ -130,7 +130,7 @@ def read_entry(path):
     return {
         "title": meta["title"], "date": meta["date"], "approx": "date-approx" in meta,
         "sections": meta.get("sections", "").split(), "tags": meta.get("tags", "").split(),
-        "url": f"/{year}/{slug}/", "body": body,
+        "url": f"/archive/{year}/{slug}/", "body": body,
     }
 
 
@@ -257,10 +257,8 @@ def build():
     entries = [read_entry(os.path.join(edir, f)) for f in os.listdir(edir) if f.endswith(".md")]
     entries.sort(key=lambda e: (e["date"], e["title"]), reverse=True)
 
-    # clean previously generated year folders
-    for d in os.listdir(ROOT):
-        if re.fullmatch(r"(19|20)\d\d", d):
-            shutil.rmtree(os.path.join(ROOT, d))
+    # entry pages are regenerated from scratch every time
+    shutil.rmtree(os.path.join(ROOT, "archive"), ignore_errors=True)
 
     # entry pages
     for e in entries:
@@ -269,7 +267,7 @@ def build():
         body = (f'<article class="entry">\n<p class="meta">{meta}</p>\n<h1>{esc(e["title"])}</h1>\n'
                 f'<div class="text">\n{markdown(e["body"])}\n</div>\n</article>\n'
                 f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>')
-        write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 2, home_sec))
+        write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
     # list pages
     present = {kind(e) for e in entries}
