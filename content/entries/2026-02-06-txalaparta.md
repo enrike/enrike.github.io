@@ -12,6 +12,10 @@ It contains two apps:
 - Autotxalaparta generates txalaparta-like rhythms, controlled from a GUI.
 - Interactive txalaparta listens to a single player through a microphone and answers using the patterns it has learned.
 
+![Interactive txalaparta](/media/txalaparta-interactive.webp)
+
+![Autotxalaparta](/media/txalaparta-auto.webp)
+
 Written in SuperCollider.
 
 Code: https://github.com/enrike/txalaparta

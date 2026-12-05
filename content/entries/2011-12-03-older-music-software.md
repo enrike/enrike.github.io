@@ -6,14 +6,14 @@ date-approx: yes
 ---
 
 VideoBat . VJ application
-screenshot - http://ixi-audio.net/content/scrshots/videobat.html
+![VideoBat](/media/ixi-videobat.webp)
 
 Lauki .
-screenshot - http://ixi-audio.net/content/scrshots/lauki.html
+![Lauki](/media/ixi-lauki.webp)
 video demo - http://www.youtube.com/watch?v=cVS4-Dh3S-E
 
 SpinDrum .
-screenshot - http://ixi-audio.net/content/scrshots/spindrum.html
+![SpinDrum](/media/ixi-spindrum.webp)
 video demo - http://www.youtube.com/watch?v=t3nd9FpRMpo
 
 other apps ... http://ixi-audio.net/content/body_download.html

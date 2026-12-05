@@ -131,6 +131,7 @@ def read_entry(path):
         "title": meta["title"], "date": meta["date"], "approx": "date-approx" in meta,
         "sections": meta.get("sections", "").split(), "tags": meta.get("tags", "").split(),
         "url": f"/archive/{year}/{slug}/", "body": body,
+        "image": (re.search(r"!\[[^\]]*\]\((/media/[^)\s]+)\)", body) or [None, None])[1],
     }
 
 
@@ -195,19 +196,22 @@ def chip(k):
     return f'<span class="kind k-{k}">{k}</span>' if k else ""
 
 
-def entry_list(entries, show_kind=True):
+def entry_list(entries, show_kind=True, thumbs=False):
     out, year = [], None
     for e in entries:
         y = e["date"][:4]
         if y != year:
             if year:
                 out.append("</ol></section>")
-            out.append(f'<section class="year"><h2 id="y{y}">{y}</h2><ol class="list">')
+            out.append(f'<section class="year"><h2 id="y{y}">{y}</h2><ol class="list{" thumbs" if thumbs else ""}">')
             year = y
         d = "" if e["approx"] else f'{int(e["date"][8:10])} {MONTHS[int(e["date"][5:7]) - 1][:3]}'
         k = kind(e)
         out.append(f'<li data-kind="{k}"><time datetime="{e["date"]}">{d}</time>'
-                   f'<a href="{e["url"]}">{esc(e["title"])}</a>' + (chip(k) if show_kind else "") + "</li>")
+                   f'<a href="{e["url"]}">{esc(e["title"])}</a>' + (chip(k) if show_kind else "")
+                   + ((f'<a class="thumb" href="{e["url"]}" tabindex="-1" aria-hidden="true">'
+                       f'<img src="{e["image"]}" alt="" loading="lazy"></a>' if e["image"] else "<span></span>")
+                      if thumbs else "") + "</li>")
     out.append("</ol></section>")
     return "\n".join(out)
 
@@ -282,7 +286,7 @@ def build():
     for key, label in NAV[1:]:
         sel = [e for e in entries if key in e["sections"]]
         write(f"{key}/index.html", page(f"{label} — {SITE}",
-                                        f'<h1 class="page">{label}</h1>\n' + entry_list(sel, show_kind=False),
+                                        f'<h1 class="page">{label}</h1>\n' + entry_list(sel, show_kind=False, thumbs=key == "software"),
                                         1, key))
 
     # home
