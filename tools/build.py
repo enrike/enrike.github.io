@@ -24,6 +24,11 @@ KIND = {"concert": "concert", "conference": "talk", "music": "music",
         "news": "news"}
 # Events = every entry that is in none of the sections above.
 FILTERS = ["concert", "talk", "news"]
+# Old TiddlyWiki titles of entries that were merged into another one: old title -> current title.
+OLD_TITLES = {
+    "Artículo en revista Arte y políticas de identidad.": "Arte y máquinas",
+    "Beca de creación CAF-Elhuyar 2016": "Beca creación artística CAF-Elhuyar 2016",
+}
 CSS_VERSION = __import__("hashlib").md5(open(os.path.join(ROOT, "style.css"), "rb").read()).hexdigest()[:8]
 MONTHS = "January February March April May June July August September October November December".split()
 
@@ -314,7 +319,9 @@ if (location.hash.length > 1) fetch('redirects.json').then(r => r.json()).then(m
     write("404.html", page(f"Not found — {SITE}",
                            '<h1 class="page">Not found</h1><p>This page does not exist. '
                            'Try <a href="/events/">Events</a> or the sections above.</p>', None))
-    write("redirects.json", json.dumps({e["title"]: e["url"] for e in entries}, ensure_ascii=False, indent=0))
+    redirects = {e["title"]: e["url"] for e in entries}
+    redirects.update({old: redirects[new] for old, new in OLD_TITLES.items() if new in redirects})
+    write("redirects.json", json.dumps(redirects, ensure_ascii=False, indent=0))
     print(f"built {len(entries)} entries" + (" (local mode)" if LOCAL else ""))
 
 
