@@ -13,3 +13,5 @@ Mirra is a 2D openGL python framework. It defines a set of classes to render pri
 teach students programming in python by playing around with graphics.
 More details about Mirra
 http://ixi-audio.net/content/body_software_mirra.html
+
+Code: https://github.com/enrike/mirra

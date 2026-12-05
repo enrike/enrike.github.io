@@ -12,3 +12,5 @@ http://ixi-audio.net/content/download/pyOSC_examples.zip
 
 Download crossplatform source, documentation and examples
 http://ixi-audio.net/content/download/SimpleOSC-0.3.zip
+
+Code: https://github.com/enrike/simpleOSC

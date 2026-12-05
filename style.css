@@ -130,6 +130,7 @@ ol.list li[hidden], section.year[hidden] { display: none; }
 .entry .text { max-width: 70ch; }
 .entry img { display: block; max-width: 100%; height: auto; margin: 24px 0; border-radius: 6px; }
 p.back { font-size: 14px; margin: 56px 0 0; }
+p.back.top { margin: 0 0 18px; }
 p.back a { text-decoration: none; color: var(--muted); }
 p.back a:hover { color: var(--accent); }
 

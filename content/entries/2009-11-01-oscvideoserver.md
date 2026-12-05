@@ -1,6 +1,6 @@
 ---
 title: oscVideoServer
-date: 2011-12-03
+date: 2009-11-01
 sections: software
 date-approx: yes
 ---
@@ -12,3 +12,5 @@ Windows | http://ixi-audio.net/content/download/oscVideoServer/oscVideoServer0.1
 Mac OSX | http://ixi-audio.net/content/download/oscVideoServer/oscVideoServer0.1_mac.zip
 Linux binary | http://ixi-audio.net/content/download/oscVideoServer/oscVideoServer0.1_bin_linux.tar.gz
 source code | http://ixi-audio.net/content/download/oscVideoServer/oscVideoServer0.1_src.tar.gz
+
+Code: https://github.com/enrike/oscVideoServer

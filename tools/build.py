@@ -264,9 +264,11 @@ def build():
     for e in entries:
         home_sec = e["sections"][0] if e["sections"] else "timeline"
         meta = f'<time datetime="{e["date"]}">{nice_date(e)}</time> {chip(kind(e))}'
-        body = (f'<article class="entry">\n<p class="meta">{meta}</p>\n<h1>{esc(e["title"])}</h1>\n'
+        back = f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>'
+        body = (back.replace('class="back"', 'class="back top"') +
+                f'<article class="entry">\n<p class="meta">{meta}</p>\n<h1>{esc(e["title"])}</h1>\n'
                 f'<div class="text">\n{markdown(e["body"])}\n</div>\n</article>\n'
-                f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>')
+                + back)
         write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
     # list pages
