@@ -14,3 +14,5 @@ https://econtact.ca/10_4/magnusson_hurtado_survey.html
 A revised and expanded version of the paper "The Acoustic, the Digital and the Body: A Survey on Musical Instruments", presented at NIME 2007.
 
 https://nime.org/proc/nime2007_magnusson/
+
+Reprinted in 2017 in A NIME Reader (Springer): ["The Acoustic, the Digital and the Body" in A NIME Reader](/archive/2017/the-acoustic-the-digital-and-the-body-a-nime-reader/)
