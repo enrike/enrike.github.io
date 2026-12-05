@@ -6,7 +6,7 @@ Plain static HTML. No database, no server code.
 
 - `content/entries/*.md` — one file per entry (title, date, sections, tags + text).
   `sections` puts it in Music / Installations / Publications / Software;
-  every entry also appears in Timeline.
+  entries with no `sections` (concerts, talks, news) appear in Events.
 - `content/home.md` — the front page (Next, About, music selection).
   `:::next` and `:::about` mark the two boxes at the top.
 - `media/` — web-sized images used by the entries.

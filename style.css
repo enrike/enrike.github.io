@@ -77,7 +77,7 @@ h1.page { margin-bottom: 18px; }
 .k-installation { --c: var(--installation); } .k-publication { --c: var(--publication); }
 .k-software { --c: var(--software); } .k-news { --c: var(--news); }
 
-/* timeline filter */
+/* events filter */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
 .filters button {
   --c: var(--ink);

@@ -6,7 +6,7 @@
                                       # site can be browsed from disk
 
 No dependencies. Generated: index.html, 404.html, redirects.json and the
-folders timeline/ music/ installations/ publications/ software/ and archive/ (one page per entry, by year).
+folders events/ music/ installations/ publications/ software/ and archive/ (one page per entry, by year).
 """
 import html, json, os, re, shutil, sys
 from datetime import date
@@ -17,12 +17,13 @@ LOCAL = "--local" in sys.argv
 
 SITE = "enrike hurtado"
 TAGLINE = "making rules to make music"
-NAV = [("timeline", "Timeline"), ("music", "Music"), ("installations", "Installations"),
+NAV = [("events", "Events"), ("music", "Music"), ("installations", "Installations"),
        ("publications", "Publications"), ("software", "Software")]
 KIND = {"concert": "concert", "conference": "talk", "music": "music",
         "installations": "installation", "publications": "publication", "software": "software",
         "news": "news"}
-FILTERS = ["concert", "talk", "music", "installation", "publication", "software", "news"]
+# Events = every entry that is in none of the sections above.
+FILTERS = ["concert", "talk", "news"]
 CSS_VERSION = __import__("hashlib").md5(open(os.path.join(ROOT, "style.css"), "rb").read()).hexdigest()[:8]
 MONTHS = "January February March April May June July August September October November December".split()
 
@@ -141,7 +142,7 @@ def kind(e):
     for t in e["tags"] + e["sections"]:
         if t in KIND:
             return KIND[t]
-    return ""
+    return "news"
 
 
 def nice_date(e):
@@ -222,7 +223,7 @@ def entry_list(entries, show_kind=True, thumbs=False):
 
 
 FILTER_JS = """<script>
-// Timeline filter: show only one kind of entry.
+// Events filter: show only one kind of entry.
 {
   const bar = document.querySelector('.filters');
   bar.addEventListener('click', ev => {
@@ -271,7 +272,7 @@ def build():
 
     # entry pages
     for e in entries:
-        home_sec = e["sections"][0] if e["sections"] else "timeline"
+        home_sec = e["sections"][0] if e["sections"] else "events"
         meta = f'<time datetime="{e["date"]}">{nice_date(e)}</time> {chip(kind(e))}'
         back = f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>'
         body = (back.replace('class="back"', 'class="back top"') +
@@ -281,13 +282,18 @@ def build():
         write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
     # list pages
-    present = {kind(e) for e in entries}
+    events = [e for e in entries if not e["sections"]]
+    present = {kind(e) for e in events}
     buttons = '<button data-k="" aria-pressed="true">all</button>' + "".join(
         f'<button data-k="{k}" class="k-{k}" aria-pressed="false">{k}</button>' for k in FILTERS if k in present)
-    write("timeline/index.html", page(
-        f"Timeline — {SITE}",
-        f'<h1 class="page">Timeline</h1>\n<div class="filters" role="group" aria-label="Filter">{buttons}</div>\n'
-        + entry_list(entries) + "\n" + FILTER_JS, 1, "timeline"))
+    write("events/index.html", page(
+        f"Events — {SITE}",
+        f'<h1 class="page">Events</h1>\n<div class="filters" role="group" aria-label="Filter">{buttons}</div>\n'
+        + entry_list(events) + "\n" + FILTER_JS, 1, "events"))
+    # the old Timeline address now goes to Events
+    write("timeline/index.html", '<!DOCTYPE html><meta charset="utf-8"><title>Events</title>'
+          f'<meta http-equiv="refresh" content="0; url={rel("/events/", 1)}">'
+          f'<a href="{rel("/events/", 1)}">Events</a>')
     for key, label in NAV[1:]:
         sel = [e for e in entries if key in e["sections"]]
         write(f"{key}/index.html", page(f"{label} — {SITE}",
@@ -307,7 +313,7 @@ if (location.hash.length > 1) fetch('redirects.json').then(r => r.json()).then(m
     write("index.html", page(f"{SITE} — {TAGLINE}", f'<div class="home">\n{blocks(home)}\n</div>\n{script}', 0))
     write("404.html", page(f"Not found — {SITE}",
                            '<h1 class="page">Not found</h1><p>This page does not exist. '
-                           'Try <a href="/timeline/">the list of all entries</a>.</p>', None))
+                           'Try <a href="/events/">Events</a> or the sections above.</p>', None))
     write("redirects.json", json.dumps({e["title"]: e["url"] for e in entries}, ensure_ascii=False, indent=0))
     print(f"built {len(entries)} entries" + (" (local mode)" if LOCAL else ""))
 
