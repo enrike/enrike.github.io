@@ -2,6 +2,7 @@
 title: “Corpo Memória Desperdício”. Covhila, Portugal
 date: 2010-02-22
 tags: news
+sections: installations
 ---
 
 “Corpo Memória Desperdício” Installation at Café Concerto in Teatro das Beiras. Covhila, Portugal.

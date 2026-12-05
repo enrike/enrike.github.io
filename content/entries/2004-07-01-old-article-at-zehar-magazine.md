@@ -1,9 +1,8 @@
 ---
 title: old article at Zehar magazine
-date: 2005-01-01
+date: 2004-07-01
 tags: news
 sections: publications
-date-approx: yes
 ---
 
 published in 2005? this is the english version, there is also basque and spanish versions

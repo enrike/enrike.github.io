@@ -2,6 +2,7 @@
 title: bienal internacional de arte contemporáneo ula 2010
 date: 2010-05-05
 tags: news
+sections: installations
 ---
 
 Flower, an endless music application shown in a colective exhibition in Merida, Venezuela
