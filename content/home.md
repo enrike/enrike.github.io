@@ -29,10 +29,6 @@ In 2015 he completed a PhD at the University of the Basque Country which explore
 
 <iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=1175006484/size=small/bgcol=ffffff/linkcol=0687f5/transparent=true/" seamless><a href="https://repetidor-shop.bandcamp.com/album/zakhur-hil-bati">Zakhur hil bati by IbonRG eta Enrike Hurtado</a></iframe>
 
-#### Morishta I at  KAARMIIC, an Audio-Homenaje-Audio-Tribute to Miguel A. García by various artists 01/25
-
-<iframe style="border: 0; width: 100%; height: 42px;" src="https://bandcamp.com/EmbeddedPlayer/album=2019675317/size=small/bgcol=ffffff/linkcol=0687f5/track=3287530968/transparent=true/" seamless><a href="https://kaarmiic.bandcamp.com/album/kaarmiic-audio-homenaje-audio-tribute-miguel-a-garc-a">KAARMIIC –––––––––– Audio-Homenaje / Audio-Tribute Miguel A. García by various artists</a></iframe>
-
 #### Lets Take it Over track at *SIMBIOSIS II* 11/24
 
 a compilation to collect aid for those affected by the DANA in southeastern Spain
