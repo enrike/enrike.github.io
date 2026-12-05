@@ -6,7 +6,6 @@ date-approx: yes
 ---
 
 VideoBat . VJ application
-![VideoBat](/media/ixi-videobat.webp)
 
 Lauki .
 ![Lauki](/media/ixi-lauki.webp)
