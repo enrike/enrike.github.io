@@ -6,7 +6,7 @@ El dueño habla en castellano y pide cambios en lenguaje natural
 
 ## Reglas importantes
 
-- **No tocar nunca `phd.html`, `stuff.html` ni `backup/`.** Son otras cosas; ni leerlas ni cambiarlas.
+- **No tocar nunca `phd.html`, `stuff.html`, `index_old.html` (el TiddlyWiki antiguo, guardado por el dueño) ni `backup/`.** Ni leerlas ni cambiarlas.
 - **Publicar solo cuando lo diga** ("publica", "súbelo", "cuando acabes publica").
   Mientras tanto: commit y push a la rama de trabajo (p. ej. `claude/static-site`) y decir
   "Dime «publica» y lo subo".
