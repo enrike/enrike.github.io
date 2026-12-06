@@ -1,5 +1,5 @@
 ---
-title: "Universos excéntricos", Águeda Simó @ Sala Ceferino del Olmo, Barakaldo
+title: Sound design for "Universos excéntricos" by Águeda Simó @ Sala Ceferino del Olmo, Barakaldo
 date: 2025-03-05
 sections: installations
 ---
@@ -10,7 +10,7 @@ Installation by Águeda Simó. Sound by Enrike Hurtado.
 
 Three works about the relativity of space and its eccentricities: "Uncertain Space" (interactive virtual reality installation), "Eccentric Spaces" (stereoscopic video installation) and "Excéntrica" (stereoscopic video). Visitors move through its dimensions with a controller and 3D glasses.
 
-Earlier at Torre de Ariz, Basauri: ["Uncertain Space", Águeda Simó @ Torre de Ariz, Basauri](/archive/2025/uncertain-space-agueda-simo-torre-de-ariz-basauri/)
+Earlier at Torre de Ariz, Basauri: [Sound design for "Uncertain Space" by Águeda Simó @ Torre de Ariz, Basauri](/archive/2025/uncertain-space-agueda-simo-torre-de-ariz-basauri/)
 
 https://agenda.elcorreo.com/evento/agueda-simo-universos-excentricos-804754.html
 
