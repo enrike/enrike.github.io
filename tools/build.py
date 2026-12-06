@@ -28,6 +28,7 @@ FILTERS = ["concert", "talk", "news"]
 OLD_TITLES = {
     "Artículo en revista Arte y políticas de identidad.": "Arte y máquinas",
     "Beca de creación CAF-Elhuyar 2016": "Beca creación artística CAF-Elhuyar 2016",
+    "old interview at soundtoys": "Interview @ Soundtoys.net (2005/08/30)",
 }
 CSS_VERSION = __import__("hashlib").md5(open(os.path.join(ROOT, "style.css"), "rb").read()).hexdigest()[:8]
 MONTHS = "January February March April May June July August September October November December".split()
