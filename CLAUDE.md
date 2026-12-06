@@ -80,5 +80,5 @@ Menú: **Events · Music · Installations · Publications · Software**.
 
 ## Pendiente / ideas
 
-- Unas ~30 entradas antiguas tienen fecha aproximada (`date-approx: yes`); el dueño puede dar las fechas exactas.
+- Unas 34 entradas antiguas tienen fecha aproximada (`date-approx: yes`); el dueño puede dar las fechas exactas.
 - Ramas sobrantes `claude/preview` y `claude/static-site`: el dueño puede borrarlas en GitHub si quiere.
