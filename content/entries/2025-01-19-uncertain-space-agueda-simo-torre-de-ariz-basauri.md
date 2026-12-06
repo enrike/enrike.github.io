@@ -1,0 +1,13 @@
+---
+title: "Uncertain Space", Águeda Simó @ Torre de Ariz, Basauri
+date: 2025-01-19
+sections: installations
+---
+
+"Uncertain Space", an interactive virtual reality installation by Águeda Simó at Torre de Ariz, Basauri. Until the 7th of February 2025.
+
+Sound in collaboration.
+
+Real-time graphics, spatialized sound and stereoscopic projection: an audiovisual landscape that mixes physical and virtual space. Originally created for the five-projection CAVE virtual reality system at CEDINT (Universidad Politécnica de Madrid), adapted for Basauri to a frontal stereoscopic rear-projection system.
+
+https://bidebieta.eus/noticias/basauri/2025/01/19/exposicion-realidad-virtual-torre-ariz/
