@@ -20,4 +20,6 @@ Prensa / Press / Berriak
 
 https://www.berria.eus/podcastak/murmur/jon-miranderen-poema-musikatu-zenbait-eta-azken-kantuetako-batzuk_8544402_110_S.html
 
+https://www.berria.eus/podcastak/murmur/jazzetik-hasi-eta-poparen-aldaeretara-bide-ez-hain-maiztuetatik_9119728_110_S.html
+
 https://go.ivoox.com/rf/184029883
