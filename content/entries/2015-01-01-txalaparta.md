@@ -19,6 +19,8 @@ It contains two apps:
 
 Written in SuperCollider.
 
+[New web app (2026)](/archive/2026/txalaparta-web/).
+
 Code: https://github.com/enrike/txalaparta
 More info and standalone apps: https://www.ixi-audio.net/txalaparta
 Related: onset detection for txalaparta using contact mics, https://github.com/enrike/txalaonsets
