@@ -9,6 +9,6 @@ tags: news
 
 Meeting on Soinumapa.net, the collaborative sound map of the Basque Country, organised by Arteleku and Audiolab.
 
-Participants included Enrike Hurtado, Iñigo Telletxea, Luz Maria Sánchez, Xavier Balderas, Oier Iruretagoiena and Xabier Erkizia.
+Enrike Hurtado is credited as a collaborator on the Soinumapa.net project.
 
 [Documentation in the Makusi – Tabakalera archive](https://makusi.tabakalera.eus/es/ekintzak/soinumapanet-2009-euskal-herriko-soinuen-mapa/).

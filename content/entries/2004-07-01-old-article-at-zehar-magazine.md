@@ -6,6 +6,8 @@ sections: publications
 summary: Magazine article · Zehar nº 53 (Arteleku)
 ---
 
-published in 2005? this is the english version, there is also basque and spanish versions
+Published in 2004 in Zehar no. 53, Entzumenaren perspektibak / Perspectivas del oído. English, Basque and Spanish versions.
 
 http://arteleku.net/4.1/zehar/53/Hurtadoengl.pdf
+
+[Arteleku archive: Zehar no. 53](https://artxibo.arteleku.net/es/islandora/object/arteleku%3A270).
