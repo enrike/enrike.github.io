@@ -30,7 +30,7 @@ Estático puro: HTML generado por un script Python sin dependencias. Nada de bas
   ---
   title: Título
   date: 2025-03-05
-  sections: installations        # music | installations | publications | software (puede haber varias, o ninguna)
+  sections: installations        # events | music | installations | publications | software (puede haber varias, o ninguna)
   tags: concert                  # concert | conference (sale como "talk") | news
   date-approx: yes               # opcional: muestra solo el año
   summary: Texto corto           # opcional: línea gris bajo el título en las páginas de sección
@@ -57,7 +57,7 @@ Estático puro: HTML generado por un script Python sin dependencias. Nada de bas
 
 Menú: **Events · Music · Installations · Publications · Software**.
 - Una entrada con `sections:` sale en esas secciones.
-- **Events** = todas las entradas SIN `sections` (conciertos, charlas, noticias: becas, residencias,
+- **Events** = todas las entradas SIN `sections` o con `events` indicado explícitamente (conciertos, charlas, noticias: becas, residencias,
   entrevistas). Filtros: all / concert / talk / news. Las que no tienen tag salen como "news".
   `/timeline/` redirige a `/events/`.
 - Software y Publications muestran el `summary` bajo el título; Software además una miniatura

@@ -22,7 +22,7 @@ NAV = [("events", "Events"), ("music", "Music"), ("installations", "Installation
 KIND = {"concert": "concert", "conference": "talk", "music": "music",
         "installations": "installation", "publications": "publication", "software": "software",
         "news": "news"}
-# Events = every entry that is in none of the sections above.
+# Events = uncategorised entries and entries explicitly assigned to Events.
 FILTERS = ["concert", "talk", "news"]
 # Old TiddlyWiki titles of entries that were merged into another one: old title -> current title.
 OLD_TITLES = {
@@ -288,7 +288,7 @@ def build():
         write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
     # list pages
-    events = [e for e in entries if not e["sections"]]
+    events = [e for e in entries if not e["sections"] or "events" in e["sections"]]
     present = {kind(e) for e in events}
     buttons = '<button data-k="" aria-pressed="true">all</button>' + "".join(
         f'<button data-k="{k}" class="k-{k}" aria-pressed="false">{k}</button>' for k in FILTERS if k in present)
