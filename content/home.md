@@ -9,11 +9,13 @@
 :::about
 ## About
 
-Enrike is part of http://www.ixi-audio.net and teaches sound art at the faculty of Fine Arts of the University of the Basque Country in Bilbao. https://orcid.org/0000-0001-6030-1006
+Enrike Hurtado is an artist, musician and researcher. He teaches sound art at the Faculty of Fine Arts of the University of the Basque Country in Bilbao. https://orcid.org/0000-0001-6030-1006
 
-Trained as an artist, Enrike Hurtado’s practice ranges from live improvisation and sound installations to conceptual recordings. Part of the Basque Country punk/post-hardcore scene, he started making computer music in the early 2000’s within the [ixi collective](http://www.ixi-audio.net) in London while developing their singular experimental music software. Hurtado often re-purposed punk and noise rock paradigms such as textured distortion and feedback through the lenses of avant-garde music, improvisation, experimental software and conceptual art. 
+Trained as a visual artist, his practice ranges from live improvisation and sound installations to conceptual recordings. With a background in the Basque independent music scene, he began working with computer music in London in the early 2000s through [ixi audio](https://www.ixi-audio.net), an experimental music software project he develops with Thor Magnusson. His work draws on both popular music and experimental traditions, exploring their intersections through improvisation, technology and conceptual art.
 
-In 2015 he completed a PhD at the University of the Basque Country which explored the relationship between algorithmic experimental music and the basque ancient percussive tradition of txalaparta (https://www.ixi-audio.net/txalaparta). He currently collaborates with the Intelligent Instruments Lab at the Iceland University of the Arts https://iil.is/
+He has an ongoing musical collaboration with Ibon RG and has also worked with Miguel A. García (Xedh) and Sarah Rasines.
+
+In 2015 he completed a PhD at the University of the Basque Country exploring the relationship between algorithmic music and the traditional Basque percussion practice of txalaparta (https://www.ixi-audio.net/txalaparta). He currently collaborates with the Intelligent Instruments Lab at the Iceland University of the Arts https://iil.is/
 :::
 
 <!--Hurtado has released music under his own name and the pseudonyms Bazterrak and Azunak on labels such us Crystal Mine, Eclectic Reactions, Pan y Rosas Discos, Antena.br, Larraskito and ixi audio. Enrike has collaborated, among others, with Miguel A. Garcia, Thor Magnusson, Mattin and the experimental film maker Jorge Nuñez. In 2021 he started collaborating with Ibon RG in a project that mixes free improvisation, drone and noise music with traditional music from the Basque Country. The duo released the acclaimed oMOrruMU baMAt LP this year on Repetidor (Madrid). Hurtado has performed in different festivals and venues such as Zarata Fest, MEM and Le Larraskitu club in Bilbao, Ultrasound in Huddersfield, Ertz in Bera, Pixelache in Helsinki, Künstlerhaus Büchsenhausen in Innsbruck, La Faena in Madrid and Academia de España in Roma. -->
