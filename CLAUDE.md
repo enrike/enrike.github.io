@@ -7,9 +7,7 @@ El dueño habla en castellano y pide cambios en lenguaje natural
 ## Reglas importantes
 
 - **No tocar nunca `phd.html`, `stuff.html`, `index_old.html` (el TiddlyWiki antiguo, guardado por el dueño) ni `backup/`.** Ni leerlas ni cambiarlas.
-- **Publicar solo cuando lo diga** ("publica", "súbelo", "cuando acabes publica").
-  Mientras tanto: commit y push a la rama de trabajo (p. ej. `claude/static-site`) y decir
-  "Dime «publica» y lo subo".
+- **Publicar automáticamente los cambios que solicite el dueño**, salvo que pida que no se publiquen o se detecte un riesgo de romper algo (errores de compilación, conflictos, enlaces rotos introducidos u otros problemas relevantes). En ese caso, informar del riesgo y dejar los cambios en una rama de trabajo hasta resolverlo.
 - Publicar = push a `master` sin pisar nada:
   ```
   R=$(git ls-remote origin refs/heads/master | cut -f1) && git merge-base --is-ancestor $R HEAD && git push origin HEAD:master

@@ -9,7 +9,7 @@ code: https://github.com/enrike/mirra
 
 A Python OpenGL 2D graphics library.
 
-  - Discontinued . I am currently working more with OpenFrameworks (C++) or Supercollider using the Pen class to draw to achieve similar results.**
+Mirra still works, although I rarely use it these days.
 
 Mirra is a 2D openGL python framework. It defines a set of classes to render primitive shapes. It focuses on interaction in a way like macromedia director or flash do. It runs using pygame(SDL) but it can also be used under wxPython. Mirra is also thought to
 teach students programming in python by playing around with graphics.
