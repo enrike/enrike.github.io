@@ -220,7 +220,7 @@ def app_links(e):
         links.append(video_link(e))
     if e["code"]:
         label = re.sub(r"^https?://", "", e["code"])
-        links.append(f'Code: <a href="{esc(e["code"])}">{esc(label)}</a>')
+        links.append(f'<a href="{esc(e["code"])}">{esc(label)}</a>')
     return f'<p>{" | ".join(links)}</p>\n' if links else ""
 
 
