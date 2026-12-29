@@ -4,6 +4,7 @@ date: 2026-12-14
 sections: software
 date-approx: yes
 summary: Spatial sample instrument with a moving virtual microphone. Standalone and VST3/LV2/AU plugin.
+video: https://www.youtube.com/watch?v=xWLIwCK4bk4
 ---
 
 StockSynth is an instrument by ixi audio. Sixteen sample-playing boxes occupy a two-dimensional field, and a movable virtual microphone listens to the boxes within its radius. Their distance from the microphone determines their volume; their position controls pitch and stereo pan. The microphone can also wander automatically.

@@ -140,6 +140,7 @@ def read_entry(path):
         "sections": meta.get("sections", "").split(), "tags": meta.get("tags", "").split(),
         "url": f"/archive/{year}/{slug}/", "body": body,
         "summary": meta.get("summary", ""),
+        "video": meta.get("video", ""),
         "image": (re.search(r"!\[[^\]]*\]\((/media/[^)\s]+)\)", body) or [None, None])[1],
     }
 
@@ -205,6 +206,10 @@ def chip(k):
     return f'<span class="kind k-{k}">{k}</span>' if k else ""
 
 
+def video_link(e):
+    return f'<a href="{esc(e["video"])}">Video demo</a>' if e["video"] else ""
+
+
 def entry_list(entries, show_kind=True, thumbs=False):
     out, year = [], None
     for e in entries:
@@ -218,7 +223,8 @@ def entry_list(entries, show_kind=True, thumbs=False):
         k = kind(e)
         out.append(f'<li data-kind="{k}"><time datetime="{e["date"]}">{d}</time>'
                    + (f'<div class="name"><a href="{e["url"]}">{esc(e["title"])}</a>'
-                      f'<div class="summary">{esc(e["summary"])}</div></div>'
+                      f'<div class="summary">{esc(e["summary"])}'
+                      + (f' · {video_link(e)}' if e["video"] else "") + "</div></div>"
                       if not show_kind and e["summary"] else f'<a href="{e["url"]}">{esc(e["title"])}</a>')
                    + (chip(k) if show_kind else "")
                    + ((f'<a class="thumb" href="{e["url"]}" tabindex="-1" aria-hidden="true">'
@@ -283,7 +289,8 @@ def build():
         back = f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>'
         body = (back.replace('class="back"', 'class="back top"') +
                 f'<article class="entry">\n<p class="meta">{meta}</p>\n<h1>{esc(e["title"])}</h1>\n'
-                f'<div class="text">\n{markdown(e["body"])}\n</div>\n</article>\n'
+                f'<div class="text">\n{markdown(e["body"])}\n'
+                + (f'<p>{video_link(e)}</p>\n' if e["video"] else "") + "</div>\n</article>\n"
                 + back)
         write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
