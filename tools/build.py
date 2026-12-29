@@ -141,6 +141,8 @@ def read_entry(path):
         "url": f"/archive/{year}/{slug}/", "body": body,
         "summary": meta.get("summary", ""),
         "video": meta.get("video", ""),
+        "code": meta.get("code", ""),
+        "download": meta.get("download", ""),
         "image": (re.search(r"!\[[^\]]*\]\((/media/[^)\s]+)\)", body) or [None, None])[1],
     }
 
@@ -208,6 +210,18 @@ def chip(k):
 
 def video_link(e):
     return f'<a href="{esc(e["video"])}">Video demo</a>' if e["video"] else ""
+
+
+def app_links(e):
+    links = []
+    if e["download"]:
+        links.append(f'<a href="{esc(e["download"])}">Download</a>')
+    if e["video"]:
+        links.append(video_link(e))
+    if e["code"]:
+        label = re.sub(r"^https?://", "", e["code"])
+        links.append(f'Code: <a href="{esc(e["code"])}">{esc(label)}</a>')
+    return f'<p>{" | ".join(links)}</p>\n' if links else ""
 
 
 def entry_list(entries, show_kind=True, thumbs=False):
@@ -289,8 +303,7 @@ def build():
         back = f'<p class="back"><a href="/{home_sec}/">← {home_sec}</a></p>'
         body = (back.replace('class="back"', 'class="back top"') +
                 f'<article class="entry">\n<p class="meta">{meta}</p>\n<h1>{esc(e["title"])}</h1>\n'
-                f'<div class="text">\n{markdown(e["body"])}\n'
-                + (f'<p>{video_link(e)}</p>\n' if e["video"] else "") + "</div>\n</article>\n"
+                f'<div class="text">\n{app_links(e)}{markdown(e["body"])}\n</div>\n</article>\n'
                 + back)
         write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
