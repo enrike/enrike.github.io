@@ -4,6 +4,9 @@ date: 2015-01-01
 sections: software
 date-approx: yes
 summary: Generative and interactive txalaparta, from my PhD research.
+launch: https://www.ixi-audio.net/txalaparta
+launch_label: More info and standalone apps
+code: https://github.com/enrike/txalaparta
 ---
 
 Software to research txalaparta rhythms by implementing them in a digital system. It was developed as part of my doctoral research on algorithmic music and the txalaparta.
@@ -21,8 +24,4 @@ Written in SuperCollider.
 
 [New web app (2026)](/archive/2026/txalaparta-web/).
 
-Code: https://github.com/enrike/txalaparta
-More info and standalone apps: https://www.ixi-audio.net/txalaparta
 Related: onset detection for txalaparta using contact mics, https://github.com/enrike/txalaonsets
-
-License: GNU GPL.

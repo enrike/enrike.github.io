@@ -143,6 +143,12 @@ def read_entry(path):
         "video": meta.get("video", ""),
         "code": meta.get("code", ""),
         "download": meta.get("download", ""),
+        "download_mac": meta.get("download_mac", ""),
+        "download_windows": meta.get("download_windows", ""),
+        "download_source": meta.get("download_source", ""),
+        "launch": meta.get("launch", ""),
+        "launch_label": meta.get("launch_label", ""),
+        "code_label": meta.get("code_label", ""),
         "image": (re.search(r"!\[[^\]]*\]\((/media/[^)\s]+)\)", body) or [None, None])[1],
     }
 
@@ -214,12 +220,19 @@ def video_link(e):
 
 def app_links(e):
     links = []
+    if e["launch"]:
+        label = e["launch_label"] or "Open online"
+        links.append(f'<a href="{esc(e["launch"])}">{esc(label)}</a>')
     if e["download"]:
         links.append(f'<a href="{esc(e["download"])}">Download</a>')
+    for key, label in (("download_mac", "macOS"), ("download_windows", "Windows"),
+                       ("download_source", "Source ZIP")):
+        if e[key]:
+            links.append(f'<a href="{esc(e[key])}">{label}</a>')
     if e["video"]:
         links.append(video_link(e))
     if e["code"]:
-        label = re.sub(r"^https?://", "", e["code"])
+        label = e["code_label"] or re.sub(r"^https?://", "", e["code"])
         links.append(f'<a href="{esc(e["code"])}">{esc(label)}</a>')
     return f'<p>{" | ".join(links)}</p>\n' if links else ""
 

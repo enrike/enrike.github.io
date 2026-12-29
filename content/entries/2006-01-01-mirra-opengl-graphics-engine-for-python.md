@@ -4,6 +4,7 @@ date: 2006-01-01
 sections: software
 date-approx: yes
 summary: 2D OpenGL graphics library for Python.
+code: https://github.com/enrike/mirra
 ---
 
 A Python OpenGL 2D graphics library.
@@ -14,5 +15,3 @@ Mirra is a 2D openGL python framework. It defines a set of classes to render pri
 teach students programming in python by playing around with graphics.
 More details about Mirra
 http://ixi-audio.net/content/body_software_mirra.html
-
-Code: https://github.com/enrike/mirra
