@@ -11,7 +11,7 @@
 
 Enrike Hurtado’s practice spans live improvisation, sound installations and conceptual recordings, bringing popular music and experimental traditions into dialogue. He teaches sound art at the Faculty of Fine Arts of the University of the Basque Country (UPV/EHU) in Bilbao.
 
-With a background in the Basque independent music scene, he began making computer music in London in the early 2000s through [ixi audio](https://www.ixi-audio.net), an experimental software project developed with Thor Magnusson. He works regularly with Ibon RG and has collaborated with Miguel A. García (Xedh), Sarah Rasines and many others.
+With a background in the Basque independent music scene, he began making computer music in London in the early 2000s through [ixi audio](https://www.ixi-audio.net), an experimental software project developed with Thor Magnusson ([25 years of ixi audio — video](https://www.youtube.com/watch?v=iIUo6aVY094)). He works regularly with Ibon RG and has collaborated with Miguel A. García (Xedh), Sarah Rasines and many others.
 
 His 2015 PhD explored the relationship between algorithmic music and the Basque percussion tradition of [txalaparta](https://www.ixi-audio.net/txalaparta). He currently collaborates with the [Intelligent Instruments Lab](https://iil.is/) at the Iceland University of the Arts.
 
