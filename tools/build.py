@@ -10,6 +10,8 @@ folders events/ music/ installations/ publications/ software/ and archive/ (one 
 """
 import html, json, os, re, shutil, sys
 from datetime import date
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
@@ -32,6 +34,77 @@ OLD_TITLES = {
 }
 CSS_VERSION = __import__("hashlib").md5(open(os.path.join(ROOT, "style.css"), "rb").read()).hexdigest()[:8]
 MONTHS = "January February March April May June July August September October November December".split()
+
+
+# Open video, code and social destinations in a new tab; keep site navigation intact.
+TAB_HOSTS = (
+    "youtube.com", "youtu.be", "youtube-nocookie.com", "vimeo.com",
+    "github.com", "githubusercontent.com", "instagram.com", "facebook.com",
+    "fb.com", "twitter.com", "x.com", "linkedin.com", "myspace.com",
+    "soundcloud.com", "bandcamp.com", "flickr.com", "dailymotion.com",
+    "tiktok.com", "mastodon.social", "makusi.tabakalera.eus",
+)
+
+
+def external_tabs(document, own_hosts=()):
+    """Update only matching anchor tags, preserving surrounding HTML verbatim."""
+    offsets = [0]
+    offsets.extend(m.end() for m in re.finditer(r"\n", document))
+    edits = []
+
+    class LinkParser(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            if tag != "a":
+                return
+            attrs = dict(attrs)
+            href = attrs.get("href") or ""
+            try:
+                url = urlsplit(href)
+                host = (url.hostname or "").lower()
+            except ValueError:
+                return
+            if (not host or host in own_hosts or
+                    (url.scheme and url.scheme not in ("http", "https"))):
+                return
+            platform = any(host == h or host.endswith("." + h) for h in TAB_HOSTS)
+            download = ("download" in attrs or
+                        re.search(r"\.(?:zip|tar\.gz|tgz|7z|rar|dmg|exe|msi|deb|rpm|sit)$",
+                                  url.path, re.I))
+            if not (platform or download):
+                return
+            original = self.get_starttag_text()
+            updated = original
+            if (attrs.get("target") or "").lower() != "_blank":
+                updated = set_attribute(updated, "target", "_blank")
+            rel = (attrs.get("rel") or "").split()
+            # Preserve existing rel tokens and remove an explicit opener directive.
+            new_rel = [token for token in rel if token.lower() != "opener"]
+            for token in ("noopener", "noreferrer"):
+                if token not in {value.lower() for value in new_rel}:
+                    new_rel.append(token)
+            if new_rel != rel:
+                updated = set_attribute(updated, "rel", " ".join(new_rel))
+            if updated != original:
+                line, column = self.getpos()
+                start = offsets[line - 1] + column
+                edits.append((start, start + len(original), updated))
+
+    parser = LinkParser(convert_charrefs=False)
+    parser.feed(document)
+    parser.close()
+    for start, end, updated in reversed(edits):
+        document = document[:start] + updated + document[end:]
+    return document
+
+
+def set_attribute(tag, name, value):
+    # Tokenize attributes so a target= string inside another value cannot match.
+    pattern = re.compile(r"""(\s+)([^\s=/>]+)(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?""")
+    for match in pattern.finditer(tag, 2):
+        if match[2].lower() == name:
+            return tag[:match.start()] + f'{match[1]}{name}="{value}"' + tag[match.end():]
+    position = len(tag) - (2 if tag.endswith("/>") else 1)
+    return tag[:position].rstrip() + f' {name}="{value}"' + tag[position:]
 
 
 # ---------------------------------------------------------------- markdown
@@ -205,6 +278,7 @@ def page(title, body, depth, current=None, description=""):
 </body>
 </html>
 """
+    doc = external_tabs(doc, ("enrike.ixi-audio.net", "enrike.github.io"))
     if depth is None:  # 404 page: served at any path, keep absolute links
         return doc
     return re.sub(r'(href|src)="(/[^"]*)"', lambda m: f'{m[1]}="{rel(m[2], depth)}"', doc)
@@ -218,17 +292,23 @@ def video_link(e):
     return f'<a href="{esc(e["video"])}">Video demo</a>' if e["video"] else ""
 
 
+def download_target(url):
+    host = urlsplit(url).hostname
+    return (' target="_blank" rel="noopener noreferrer"'
+            if host and host not in ("enrike.ixi-audio.net", "enrike.github.io") else "")
+
+
 def app_links(e):
     links = []
     if e["launch"]:
         label = e["launch_label"] or "Open online"
         links.append(f'<a href="{esc(e["launch"])}">{esc(label)}</a>')
     if e["download"]:
-        links.append(f'<a href="{esc(e["download"])}">Download</a>')
+        links.append(f'<a href="{esc(e["download"])}"{download_target(e["download"])}>Download</a>')
     for key, label in (("download_mac", "macOS"), ("download_windows", "Windows"),
                        ("download_source", "Source ZIP")):
         if e[key]:
-            links.append(f'<a href="{esc(e[key])}">{label}</a>')
+            links.append(f'<a href="{esc(e[key])}"{download_target(e[key])}>{label}</a>')
     if e["video"]:
         links.append(video_link(e))
     if e["code"]:
