@@ -28,6 +28,10 @@ KIND = {"concert": "concert", "conference": "talk", "music": "music",
 FILTERS = ["concert", "talk", "news"]
 # Old TiddlyWiki titles of entries that were merged into another one: old title -> current title.
 OLD_TITLES = {
+    "Fish Tank": "FishTank 2001-2026",
+    "older music software": "ixi audio",
+    "All": "Music selection (2005–2025)",
+    "Arte y máquinas": "Arte y máquinas",
     "Artículo en revista Arte y políticas de identidad.": "Arte y máquinas",
     "Beca de creación CAF-Elhuyar 2016": "Beca creación artística CAF-Elhuyar 2016",
     "old interview at soundtoys": "Interview @ Soundtoys.net (2005/08/30)",

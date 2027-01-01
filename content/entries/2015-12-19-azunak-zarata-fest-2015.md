@@ -12,4 +12,6 @@ http://www.xedh.org/zaratafest
 
 https://archive.org/details/azunak
 
-![](https://eremuak.eus/web/wp-content/uploads/2020/09/cartelzaratero2015.jpg)
+![Zarata Fest X, 18–19 December 2015](/media/2015-zarata-fest-poster.webp)
+
+Poster from the original website. The printed programme lists Azunak on Friday 18 December; the original event entry records 19 December.
