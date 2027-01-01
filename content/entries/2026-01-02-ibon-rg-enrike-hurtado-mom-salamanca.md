@@ -4,7 +4,7 @@ date: 2026-01-02
 tags: concert
 ---
 
-2025/01/02 Ibon RG + Enrike Hurtado. Salamanca, MOM
+2026/01/02 Ibon RG + Enrike Hurtado. Salamanca, MOM
 
 con Che Garrido + Alexandre Losada
 
