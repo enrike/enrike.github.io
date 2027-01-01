@@ -36,3 +36,7 @@ https://www.eitb.tv/eu/bideoa/teleberri-tb-fin-de-semana/4104821072001/152336/26
 Irratian
 
 https://www.eitb.eus/eu/irratia/euskadi-irratia/programak/amarauna/osoa/6122281/artzeren-obratik-abiatutako-kontzertu-bereziak-bilbon-eta-donostian---/
+
+![Poster: Antzokia, 2019-01-10](/media/2019-01-10-antzokia-poster.webp)
+
+Poster: [Ibon RG’s concert archive](https://www.ibonrg.net/emanaldia/ibonrg-enrike-hurtado/)

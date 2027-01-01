@@ -17,3 +17,7 @@ Txalaparta and AI demonstration at the same event. Photo: [Haizebegi festival re
 https://haizebegi.eu/programme/
 
 https://haizebegi.eu/team-member/enrike-hurtado/
+
+![Poster: Haizebegi, 2024-10-13](/media/2024-10-13-haizebegi-poster.webp)
+
+Poster: [Ibon RG’s concert archive](https://www.ibonrg.net/emanaldia/haizebegi/)

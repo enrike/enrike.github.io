@@ -11,3 +11,7 @@ https://www.kulturklik.euskadi.eus/evento/2026/04/24/bizi-ala-iraun-2026-ibonrg-
 https://umusic.digital/kutxa-fundazioa-kluba-presents-the-first-cycles-of-2026/21192/
 
 https://umusic.digital/rocio-marquez-audience-and-more-at-bizi-ala-iraun-2026/22087/
+
+![Poster: Tabakalera, 2026-04-24](/media/2026-04-24-tabakalera-poster.webp)
+
+Poster: [Ibon RG’s concert archive](https://www.ibonrg.net/emanaldia/4725/)
