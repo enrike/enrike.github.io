@@ -11,6 +11,10 @@ tags: concert
 
 IZAR & STAR: JOXAN ARTZE. TXORIA TXORI! BAS(H)OAN + AMORANTE + AKAUZAZTE + IBON RG (+Enrike Hurtado)
 
+![Ibon RG at the Joxean Artze tribute, Dabadaba, Donostia, 26 January 2019](/media/2019-01-26-artze-dabadaba.webp)
+
+Photo: Irene Mariscal · [MondoSonoro](https://www.mondosonoro.com/criticas/conciertos-musica/izar-star-joxean-artze-2019/)
+
 - https://www.berria.eus/paperekoa/1925/023/001/2019-01-09/mundu_txiki_batetik_kantuan.htm 
 
 - https://www.mondosonoro.com/criticas/conciertos-musica/izar-star-joxean-artze-2019/ 
