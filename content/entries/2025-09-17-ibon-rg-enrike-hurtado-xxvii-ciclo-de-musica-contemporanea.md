@@ -4,7 +4,11 @@ date: 2025-09-17
 tags: concert
 ---
 
-2025/09/17 XXVII Ciclo de Música Contemporánea del Museo Vostell Malpartida. Cáceres. Ibon RG + Enrike Hurtado 
+17 September 2025. Ibon RG + Enrike Hurtado at the XXVII Ciclo de Música Contemporánea del Museo Vostell Malpartida, at the Auditorio del Complejo Cultural San Francisco, Cáceres.
+
+The programme included a morning workshop, *Introducción al toque de txalaparta*, on the history of the instrument and practical introduction to improvised playing, followed by a public encounter and concert in the afternoon. The activities were organised in collaboration with the Conservatorio Oficial de Música Hermanos Berzosa.
+
+[Workshop, encounter and concert programme, Museo Vostell Malpartida](https://museovostell.es/noticia/xxvii-ciclo-de-musica-contemporanea-taller-txalaparta/)
 
 ![Poster for the XXVII Ciclo de Música Contemporánea del Museo Vostell Malpartida, September 2025](/media/2025-09-17-vostell-cartel.webp)
 
