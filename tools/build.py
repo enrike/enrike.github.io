@@ -407,6 +407,8 @@ def build():
 
     # Keep old archive URLs working after correcting the dates of these entries.
     moved_entries = [
+        ("2016", "2015", "exposicion-del-grupo-de-investigacion-ikersoinu-en-malaga"),
+        ("2016", "2015", "ecoiconoclastas-huarte-irunea-31-07-13-09"),
         ("2011", "2008", "performance-at-arteleku"),
         ("2011", "2008", "concert-29th-of-may-in-madrid"),
         ("2011", "2008", "loops-shown-executables-exhibition-in-sevilla"),
