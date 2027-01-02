@@ -8,6 +8,4 @@ sections: installations
 
 ![](/media/expo-foto.webp)
 
-Supported by a 2021 Etxepare Basque Institute grant for the exhibition in London.
-
 [Mañana Incierto project programme, Filet Art Space](https://www.lianelang.com/manana-incierto)
