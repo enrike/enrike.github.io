@@ -9,7 +9,7 @@ Recurring guest teaching and workshops in experimental music software and creati
 
 Documented teaching visits:
 
-- 17–23 February 2003
+- 17–23 February 2003 — ixi workshop on programming and communication between interfaces and sound engines using Open Sound Control (OSC). [Aalto Media Lab Spring Demo Day 2003](https://medialabdemoday.aalto.fi/2019-and-older/2003-spring/) documents a project further developed during this workshop.
 - 14–20 March 2005
 - 27 February–2 March 2006
 - 23–29 April 2007
