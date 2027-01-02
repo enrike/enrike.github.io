@@ -19,3 +19,5 @@ Un reportaje de J.G.A.. Fotografía Javier Garayalde - Jueves, 10 de Diciembre d
 http://www.noticiasdegipuzkoa.com/2015/12/10/ocio-y-cultura/medio-siglo-de-emocion-colectiva
 
 <iframe src="https://player.vimeo.com/video/150237979" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+
+[Noticias de Gipuzkoa article preserved in Dantzan’s newspaper archive](https://dantzan.eus/hemeroteka/medio-siglo-de-emocion-colectiva)

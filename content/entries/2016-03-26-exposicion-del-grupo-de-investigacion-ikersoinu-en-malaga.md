@@ -21,3 +21,5 @@ http://arteaetateknologia.org/sites/default/files/REVISTAM%C3%81LAGA.pdf
 
 En prensa:
 http://www.malagahoy.es/article/ocio/2010060/silencio/amplificado.html
+
+[IKERSOINU exhibition catalogue (PDF)](https://arteaetateknologia.org/sites/default/files/2015_malaga_catalogo.pdf#page=5)

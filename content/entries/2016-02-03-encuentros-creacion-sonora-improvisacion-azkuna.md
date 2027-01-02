@@ -9,3 +9,5 @@ Collaboration with Miguel A. García and Oier Iruretagoiena on workshops devoted
 Documented sessions include 3 February 2016, quarterly sessions in 2017, and 8–10 June 2018 (including a public presentation).
 
 [2016 programme (PDF)](https://www.kulturklik.euskadi.eus/contenidos/evento/20160210171642/eu_def/adjuntos/bilbao_febrero_2016.pdf#page=13) · [Bilbao 2017 annual report (PDF)](https://www.bilbao.eus/ArchivoDigital/Memorias/2017_esp.pdf#page=123) · [2018 programme, Kulturklik](https://www.kulturklik.euskadi.eus/evento/2018060111485756/encuentros-de-creacion-sonora-e-improvisacion-sesiones-trimestrales-/kulturklik/es/webkklik01-detnewpr/es/)
+
+[2016 programme, Kulturklik](https://www.kulturklik.euskadi.eus/evento/20160202152316/-encuentros-de-creacion-sonora-e-improvisacion-musica-y-sonido-/kulturklik/es/webkklik00-detalle/es/)

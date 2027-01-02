@@ -81,3 +81,9 @@ https://www.badok.eus/zerrenda/2021eko-abesti-gogokoenak-i
 http://vitalweekly.net/1319.html
 
 https://spidey.kfjc.org/43872/ibonrg-enrike-hurtado-omorrumu-bamat-repetidor/
+
+[Rockdelux: 2021 national albums list](https://www.rockdelux.com/listas/listas-2021---discos-nacionales)
+
+[Soinuenea collection catalogue](https://www.soinuenea.eus/es/jm-beltran-arginena/omorrumu-bamat/er-42184/)
+
+[Album presentation dossier in Catalan (PDF)](https://ibonrg.net/omorrumu/cat.pdf#page=1)

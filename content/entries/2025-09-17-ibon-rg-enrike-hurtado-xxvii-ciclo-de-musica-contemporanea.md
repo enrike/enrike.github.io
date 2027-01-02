@@ -23,3 +23,7 @@ https://museovostell.es/noticia/invitacion-al-xxvii-ciclo-de-musica-contemporane
 https://www.hoy.es/prov-caceres/programa-ciclo-musica-contemporanea-museo-vostell-20250910161405-nt.html
 
 https://www.rtve.es/play/videos/noticias-de-extremadura/noticias-extremadura-17-09-2025/16732858/
+
+[Official workshop and concert programme (PDF)](https://museovostell.es/wp-content/uploads/2025/09/XXVII-Ciclo-Musica-Contemporanea-_-Programa-Conservatorio.pdf#page=2)
+
+[Festival press dossier (PDF)](https://www.todalamusica.es/docs/DossierPrensa_XXVII%20CicloM%C3%BAsicaContempor%C3%A1neaMVM_.pdf#page=11)

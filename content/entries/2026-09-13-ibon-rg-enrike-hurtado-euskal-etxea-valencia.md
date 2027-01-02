@@ -21,3 +21,5 @@ Euskal Etxea de València, C/ del Peu de la Creu 8, València
 ![The audience at the concert — EuskalKultura.eus](/media/2026-09-13-valencia-chronicle-3.jpg)
 
 Photographs: EuskalKultura.eus.
+
+[Original concert announcement, Euskal Etxea de València](https://euskaletxeavalencia.eus/2026/08/12/doako-kontzertua-valenciako-euskal-etxean-ibonrg-eta-enrike-hurtado-concert-gratuit-en-leuskal-etxea-ibonrg-i-enrike-hurtado-ibonrg-y-enrike-hurtado-en-la-euskal-etxea/)

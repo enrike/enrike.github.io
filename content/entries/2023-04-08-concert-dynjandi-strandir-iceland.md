@@ -9,3 +9,5 @@ tags: concert
 ![Workshop photo: Hveravik, 2023-04-08](/media/2023-04-08-hveravik-workshop.webp)
 
 Workshop photo: [Ibon RG’s concert archive](https://www.ibonrg.net/emanaldia/txalaparta-vinnustofa-i-hveravik/)
+
+[Txalaparta workshop, Intelligent Instruments Lab](https://iil.is/news/txalaparta_dynjandi)

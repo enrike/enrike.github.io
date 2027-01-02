@@ -13,3 +13,5 @@ Poster: [Ibon RG’s concert archive](https://www.ibonrg.net/emanaldia/ibonrg-en
 ![Hi(ZKI)bridoak: oMOrruMU baMAt, 23 September 2021](/media/2021-09-23-euskararen-etxea-event-poster.webp)
 
 Event announcement: [Euskararen Etxea](https://euskararenetxea.eus/eu/berriak/hizkibridoak-2021-gonbidapenak-eskuratzeko-zehaztasunak/)
+
+[Hi(ZKI)bridoak 2021 programme, Kulturklik](https://www.kulturklik.euskadi.eus/evento/2021/09/23/hi-zki-bridoak-2021/webkklik00-detalle/es/)

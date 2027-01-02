@@ -13,3 +13,5 @@ https://vimeo.com/539690241
 ![](/media/mem2020-img-20201105-112024591.webp)
 
 ![](/media/mem2020-img-20201105-115016222.webp)
+
+[MEM 2020 festival catalogue (PDF)](https://www.musicaexmachina.com/mem20/catalogoMEM2020.pdf#page=18)
