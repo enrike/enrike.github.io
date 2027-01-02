@@ -1,10 +1,10 @@
 ---
 title: Azunak / Bazterrak split released by Eclectic reactions
-date: 2019-11-22
+date: 2019-11-20
 sections: music
 ---
 
-Azunak / Bazterrak split cassette released by Eclectic reactions
+Azunak / Bazterrak split cassette released by Eclectic Reactions on 20 November 2019.
 
 https://eclecticreactionsrecords.bandcamp.com/album/er026-azunak-bazterrak
 
