@@ -28,6 +28,9 @@ KIND = {"concert": "concert", "conference": "talk", "music": "music",
 FILTERS = ["concert", "talk", "news"]
 # Old TiddlyWiki titles of entries that were merged into another one: old title -> current title.
 OLD_TITLES = {
+    "BIME hackday talk": "Conferencia BIME hackday",
+    "concierto Astro Artian": "Bazterrak @ Arto Artian, Astra, Gernika, 14/06/2014",
+    "Azunak + La Verbena Electrónica en el festi Explora el sábado 24 Septiembre en Bilbao": "Explora Festival, Bilbao",
     "concert @ Astro Artian. 14/07/2014": "Bazterrak @ Arto Artian, Astra, Gernika, 14/06/2014",
     "Fish Tank": "FishTank 2001-2026",
     "older music software": "ixi audio",
@@ -424,6 +427,19 @@ def build():
               '<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
               f'<meta http-equiv="refresh" content="0; url={esc(target)}">'
               f'<a href="{esc(target)}">Continue to the corrected entry</a>')
+
+    # Keep both the previous archive paths and TiddlyWiki titles for merged entries.
+    merged_entries = [
+        ("2013", "bime-hackday-talk", "conferencia-bime-hackday"),
+        ("2014", "concierto-astro-artian", "concert-astro-artian-14-07-2014"),
+        ("2016", "azunak-la-verbena-electronica-en-el-festi-explora-el-sabado", "explora-festival-bilbao"),
+    ]
+    for year, old_slug, new_slug in merged_entries:
+        target = rel(f"/archive/{year}/{new_slug}/", 3)
+        write(f"archive/{year}/{old_slug}/index.html",
+              '<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
+              f'<meta http-equiv="refresh" content="0; url={esc(target)}">'
+              f'<a href="{esc(target)}">Continue to the merged entry</a>')
 
     # list pages
     events = [e for e in entries if not e["sections"] or "events" in e["sections"]]

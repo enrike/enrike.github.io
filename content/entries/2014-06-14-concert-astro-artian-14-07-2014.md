@@ -17,3 +17,9 @@ Concierto de Bazterrak (Enrike Hurtado)
 http://www.artoartian.org/eu/content/badator-ya-llega
 
 http://www.mediateletipos.net/archives/27953
+
+Additional event announcements (Saturday 14 June, programme from 11:30):
+
+http://artoartian.org/eu/content/astro-artian-kontzertuak-bazterrak
+
+http://artoartian.org/eu/content/%C2%A1ya-llega-astro-artian-badator
