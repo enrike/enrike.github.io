@@ -28,6 +28,7 @@ KIND = {"concert": "concert", "conference": "talk", "music": "music",
 FILTERS = ["concert", "talk", "news"]
 # Old TiddlyWiki titles of entries that were merged into another one: old title -> current title.
 OLD_TITLES = {
+    "concert @ Astro Artian. 14/07/2014": "Bazterrak @ Arto Artian, Astra, Gernika, 14/06/2014",
     "Fish Tank": "FishTank 2001-2026",
     "older music software": "ixi audio",
     "All": "Music selection (2005–2025)",
@@ -131,7 +132,7 @@ def inline(s):
 
     def auto(m):
         url, tail = m[1], ""
-        while url and url[-1] in ".,;:)!?»”\"'":
+        while url and (url[-1] in ".,;:)!?»”\"'" or (url[-1] == "]" and url.count("]") > url.count("["))):
             tail = url[-1] + tail
             url = url[:-1]
         label = re.sub(r"^https?://(www\.)?", "", url).rstrip("/")
@@ -407,6 +408,9 @@ def build():
     # Keep old archive URLs working after correcting the dates of these entries.
     moved_entries = [
         ("2011", "2008", "performance-at-arteleku"),
+        ("2011", "2008", "concert-29th-of-may-in-madrid"),
+        ("2011", "2008", "loops-shown-executables-exhibition-in-sevilla"),
+        ("2011", "2013", "instalacion-pensar-en-silencio-actuar-con-ruido-en"),
         ("2011", "2008", "video-from-performance-at-arteleku"),
         ("2018", "2019", "gertrude-noise-meeting"),
         ("2011", "2010", "workshop-hacktion-in-saint-etiene-higher-school-of-art-and"),

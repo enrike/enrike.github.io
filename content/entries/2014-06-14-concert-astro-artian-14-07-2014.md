@@ -1,5 +1,5 @@
 ---
-title: concert @ Astro Artian. 14/07/2014
+title: Bazterrak @ Arto Artian, Astra, Gernika, 14/06/2014
 date: 2014-06-14
 tags: concert
 ---

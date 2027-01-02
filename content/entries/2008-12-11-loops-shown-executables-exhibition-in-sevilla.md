@@ -1,8 +1,7 @@
 ---
 title: "Loops" shown "Executables" exhibition in Sevilla
-date: 2011-12-03
+date: 2008-12-11
 sections: installations
-date-approx: yes
 ---
 
 This is the text from the communication by nilo casares the curator of the exhibition.
@@ -33,3 +32,5 @@ gallery::::::::::::::::::::::espacio inciarte
 :::::::::::::::::::::::::::::c/ santa lucía, 10.
 :::::::::::::::::::::::::::::sevilla
 ```
+
+The exhibition took place 11–17 December 2008, according to the [ixi historical archive](https://www.ixi-audio.net/content/archive/2005_2008.html).
