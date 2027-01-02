@@ -405,9 +405,16 @@ def build():
         write(e["url"][1:] + "index.html", page(f'{e["title"]} — {SITE}', body, 3, home_sec))
 
     # Keep old archive URLs working after correcting the dates of these entries.
-    for slug in ("performance-at-arteleku", "video-from-performance-at-arteleku"):
-        target = rel(f"/archive/2008/{slug}/", 3)
-        write(f"archive/2011/{slug}/index.html",
+    moved_entries = [
+        ("2011", "2008", "performance-at-arteleku"),
+        ("2011", "2008", "video-from-performance-at-arteleku"),
+        ("2018", "2019", "gertrude-noise-meeting"),
+        ("2011", "2010", "workshop-hacktion-in-saint-etiene-higher-school-of-art-and"),
+        ("2011", "2010", "workshop-in-rome"),
+    ]
+    for old_year, new_year, slug in moved_entries:
+        target = rel(f"/archive/{new_year}/{slug}/", 3)
+        write(f"archive/{old_year}/{slug}/index.html",
               '<!DOCTYPE html><meta charset="utf-8"><title>Moved</title>'
               f'<meta http-equiv="refresh" content="0; url={esc(target)}">'
               f'<a href="{esc(target)}">Continue to the corrected entry</a>')

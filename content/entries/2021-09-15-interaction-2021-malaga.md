@@ -18,3 +18,5 @@ Rekalde. https://doi.org/10.1145/3471391.3471417
 A summary of the article: Digitizing the Txalaparta: Computer-Based Study of a Traditional. Enrique Hurtado, Thor Magnusson, Josu Rekalde 
 
 https://www.interaccion2021.uma.es/wp-content/uploads/2021/pdf/actas/i2021_Actas_Propias.pdf
+
+Grupo de investigación IKERSOINU: arte sonoro e interacción. Josu Rekalde, Enrique Hurtado and Mikel Arce. *Actas del XXI Congreso Internacional de Interacción Persona-Ordenador: INTERACCIÓN 20/21*, UMA Editorial, pp. 113–114. [Full paper (PDF)](https://www.interaccion2021.uma.es/wp-content/uploads/2021/pdf/actas/i2021_Actas_Propias.pdf#page=113).
